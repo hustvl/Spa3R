@@ -1,7 +1,7 @@
 import contextlib
 
 import torch
-from spa3r import SPA3R
+from spa3r import Spa3R
 
 from .base import BaseGeometryEncoder, GeometryEncoderConfig
 
